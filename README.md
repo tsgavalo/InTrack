@@ -17,7 +17,10 @@ Mockuppen fungerede som designgrundlag under hele udviklingsprocessen og gjorde 
 - sikre sammenhæng mellem design og den endelige Android-implementering  
 
 🎥 **Figma mockup (screen recording):**  
-[Indsæt link til Figma-mockup her]
+
+
+
+![InTrack Mockup](app/intrack_mockup.gif)
 
 Den færdige app er implementeret med udgangspunkt i denne mockup og justeret løbende ud fra tekniske og funktionelle krav.
 
