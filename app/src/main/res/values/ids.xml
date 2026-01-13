@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="taskCheckbox" type="id"/>
+    <item name="taskText" type="id"/>
+    <item name="habitName" type="id"/>
+    <item name="habitStreak" type="id"/>
+    <item name="doneCheck" type="id"/>
+</resources>

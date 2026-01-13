@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">InTrack</string>
+    <string name="tasks">Tasks</string>
+    <string name="habits">Habits</string>
+    <string name="money">Money</string>
+    <string name="active">Active</string>
+    <string name="completed">Completed</string>
+    <string name="no_active_tasks">No active tasks</string>
+    <string name="add_a_new_task">Add a new task...</string>
+    <string name="no_completed_tasks">No completed tasks</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
